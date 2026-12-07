@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="version" content="04 EN">
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicuña Infographic</title>
+    <link rel="stylesheet" href="style.css?v=04en">
+</head>
+
+<body>
+    <div id="app">
+        <div class="main-wrapper">
+            <!-- Panel de Debug -->
+            <div id="debug-panel" class="hidden">
+                Current screen: <span id="debug-screen-id">screen-1</span>
+            </div>
+
+            <!-- Pantalla 1: Inicio -->
+            <section id="screen-1" class="screen active" onclick="goToScreen('screen-2')">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="main-content-s1">
+                    <img src="assets/pantalla1/explore-en.png" alt="Explore how the future is being built" class="s1-title">
+                </div>
+
+                <div class="footer-s1">
+                    <img src="assets/pantalla1/mano.png" alt="Hand" class="hand-icon">
+                    <img src="assets/pantalla1/tap-to-begin-en.png" alt="Tap to begin" class="click-text">
+                </div>
+            </section>
+
+            <!-- Pantalla 2: Menú Principal -->
+            <section id="screen-2" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="menu-container">
+                    <div class="menu-btn btn-etapa1 unvisited" onclick="goToScreen('screen-3')">
+                        <div class="btn-icon-wrapper">
+                            <img id="icon-etapa1" src="assets/pantalla2/icono1oscuro.png" alt="Stage 1 icon">
+                        </div>
+                        <div class="btn-text">
+                            <h3>Stage 1 – Josemaría</h3>
+                            <p>Sulphide Processing Plant</p>
+                        </div>
+                        <img src="assets/pantalla2/flecha.png" class="btn-arrow-img" alt="Go">
+                    </div>
+
+                    <div class="menu-btn btn-etapa2 unvisited" onclick="goToScreen('screen-4')">
+                        <div class="btn-icon-wrapper">
+                            <img id="icon-etapa2" src="assets/pantalla2/icono2oscuro.png" alt="Stage 2 icon">
+                        </div>
+                        <div class="btn-text">
+                            <h3>Stage 2 – Filo del Sol</h3>
+                            <p>Oxides</p>
+                        </div>
+                        <img src="assets/pantalla2/flecha.png" class="btn-arrow-img" alt="Go">
+                    </div>
+
+                    <div class="menu-btn btn-etapa3 unvisited" onclick="goToScreen('screen-5')">
+                        <div class="btn-icon-wrapper">
+                            <img id="icon-etapa3" src="assets/pantalla2/icono3oscuro.png" alt="Stage 3 icon">
+                        </div>
+                        <div class="btn-text">
+                            <h3>Stage 3 – Filo | Sulphides</h3>
+                            <p>Plant and Infrastructure Expansion</p>
+                        </div>
+                        <img src="assets/pantalla2/flecha.png" class="btn-arrow-img" alt="Go">
+                    </div>
+
+                    <div class="bottom-cards">
+                        <div class="card card-prox" onclick="goToScreen('screen-6')">
+                            <h3>Next<br>Steps</h3>
+                        </div>
+                        <div class="card card-datos" onclick="goToScreen('screen-10')">
+                            <h3>Quick Facts<br>to Take Away</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pantalla 3: Etapa 1 Detalle -->
+            <section id="screen-3" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="detail-header bg-etapa1" onclick="goToScreen('screen-2')">
+                    <div class="btn-icon-wrapper">
+                        <img src="assets/pantalla2/icono1claro.png" alt="Stage 1 icon">
+                    </div>
+                    <div class="btn-text">
+                        <h3>Stage 1 – Josemaría</h3>
+                        <p>Sulphide Processing Plant</p>
+                    </div>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-v2">
+
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <h3 class="timeline-v2-title">Josemaría</h3>
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p><strong>Development</strong> of the Josemaría mine.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla3/1.png" alt="Mining operations">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Open-pit mining operations.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla3/2.png" alt="Crushing">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Crushing, grinding and flotation.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla3/3.png" alt="Copper and gold">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Production of copper and gold concentrate.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla3/4.png" alt="Infrastructure">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Main infrastructure located at over 4,000 metres above sea level.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pantalla 4: Etapa 2 Detalle -->
+            <section id="screen-4" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="detail-header" onclick="goToScreen('screen-2')">
+                    <div class="btn-icon-wrapper">
+                        <img src="assets/pantalla2/icono2claro.png" alt="Stage 2 icon">
+                    </div>
+                    <div class="btn-text">
+                        <h3>Stage 2 – Filo del Sol</h3>
+                        <p>Oxides</p>
+                    </div>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-v2">
+
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <h3 class="timeline-v2-title">Filo del Sol</h3>
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p><strong>Development</strong> of the first stage of Filo del Sol.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla4/1.png" alt="Open-pit mining">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Open-pit mining to extract oxidised minerals.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla4/2.png" alt="Multi-stage leaching">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Multi-stage leaching circuit.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla4/3.png" alt="Copper recovery">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Initial copper recovery.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla4/4.png" alt="Gold recovery">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Subsequent gold recovery.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla4/5.png" alt="Ore types">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Processes tailored to different ore types.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pantalla 5: Etapa 3 Detalle -->
+            <section id="screen-5" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="detail-header" onclick="goToScreen('screen-2')">
+                    <div class="btn-icon-wrapper">
+                        <img src="assets/pantalla2/icono3claro.png" alt="Stage 3 icon">
+                    </div>
+                    <div class="btn-text">
+                        <h3>Stage 3 – Filo | Sulphides</h3>
+                        <p>Plant and Infrastructure <br>Expansion</p>
+                    </div>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-v2">
+
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla5/1.png" alt="Integration">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Integration of Filo del Sol into the central processing plant.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla5/2.png" alt="Conveyor belt">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>12 km conveyor belt.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla5/3.png" alt="Plant expansion">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Expansion of the concentrator, crushing and grinding facilities.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla5/4.png" alt="Power infrastructure">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>New power, water and logistics infrastructure.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-v2-row">
+                            <div class="timeline-v2-left">
+                                <img src="assets/pantalla5/5.png" alt="Copper producers">
+                            </div>
+                            <div class="timeline-v2-center">
+                                <div class="dot-v2"></div>
+                            </div>
+                            <div class="timeline-v2-right">
+                                <p>Vicuña will be one of the world’s five largest copper producers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pantalla 6: Menú Próximos Pasos -->
+            <section id="screen-6" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="menu-container">
+                    <div class="menu-btn btn-white" onclick="goToScreen('screen-7')">
+                        <div class="btn-text">
+                            <h3 class="text-blue text-large">Power Infrastructure</h3>
+                        </div>
+                        <div class="btn-arrow" style="font-size: 35px; font-weight: bold; color: #132A55;">></div>
+                    </div>
+
+                    <div class="menu-btn btn-white" onclick="goToScreen('screen-8')">
+                        <div class="btn-text">
+                            <h3 class="text-blue text-large">Northern Corridor</h3>
+                        </div>
+                        <div class="btn-arrow" style="font-size: 35px; font-weight: bold; color: #132A55;">></div>
+                    </div>
+                </div>
+
+                <div class="bottom-buttons-pieat" style="margin-top: 30px; justify-content: center;">
+                    <button class="btn-outline"
+                        style="max-width: 240px; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-2')">
+                        <span>&lt;</span> <span>Back to Menu</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Pantalla 7: Primeras Obras PIEAT -->
+            <section id="screen-7" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+                <div class="detail-header-simple" onclick="goToScreen('screen-6')">
+                    <h3 class="text-blue">Power Infrastructure</h3>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="content-pieat">
+                    <p class="subtitle-pieat">High-Voltage Power Infrastructure Program</p>
+                    <p class="italic-pieat">Objectives</p>
+
+                    <div class="timeline-pieat">
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Meet the Project’s energy demand.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Protect sensitive areas and minimise environmental impacts.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Ensure the minimum short-circuit power required to start up the grinding circuit.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Limit the elevation of the 500 kV transmission line.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Align with national power system expansion plans.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>Promote the supply of renewable energy to the Project.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-buttons-pieat">
+                    <button class="btn-outline"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-6')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                    <button class="btn-filled"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: center; align-items: center;"
+                        onclick="goToScreen('screen-9')">View Map</button>
+                </div>
+            </section>
+
+            <!-- Pantalla 8: Corredor Norte -->
+            <section id="screen-8" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+                <div class="detail-header-simple" onclick="goToScreen('screen-6')">
+                    <h3 class="text-blue">Northern Corridor</h3>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="content-pieat">
+                    <p class="subtitle-pieat" style="font-size: 3.5vh; font-weight: 800; margin-bottom: 0;">Northern Corridor</p>
+                    <p class="italic-pieat" style="font-size: 2.5vh; margin-bottom: 5vh; font-weight: 300;">What is it?</p>
+
+                    <div class="timeline-pieat">
+                        <div class="timeline-item">
+                            <div class="dot"></div>
+                            <p>A 220 km access road from Angualasto to Vicuña, located entirely within the province of San Juan.</p>
+                        </div>
+                        <div class="timeline-item" style="margin-top: 5vh; min-height: 10vh;">
+                            <div class="dot"></div>
+                            <p>It will facilitate access, control, monitoring and oversight in areas of high environmental value, such as the San Guillermo Biosphere Reserve.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="bottom-buttons-pieat">
+                    <button class="btn-outline"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-6')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                    <button class="btn-filled"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: center; align-items: center;"
+                        onclick="goToScreen('screen-11')">View Map</button>
+                </div>
+            </section>
+
+            <!-- Pantalla 9: Mapa -->
+            <section id="screen-9" class="screen screen-mapa-container">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+                <div class="detail-header-simple" onclick="goToScreen('screen-7')">
+                    <h3 class="text-blue">First Steps</h3>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="mapa-wrapper" onclick="openMapZoom('assets/pantalla9/map-power-en.png')">
+                    <img src="assets/pantalla9/map-power-en.png" alt="Map" class="mapa-img-rounded">
+                </div>
+
+                <div class="bottom-buttons-pieat">
+                    <button class="btn-outline"
+                        style="max-width: 150px; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-7')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Pantalla 10: Datos Cortos -->
+            <section id="screen-10" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="detail-header-simple" onclick="goToScreen('screen-2')">
+                    <h3 class="text-blue">Quick Facts</h3>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="content-datos">
+                    <h2 class="title-datos">Copper to Transform<br>the World</h2>
+                    <p class="subtitle-datos">We aspire to create a multigenerational mining complex with synergies that could make it one of the largest in the world.</p>
+
+                    <div class="timeline-datos">
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/transicion.png"
+                            data-description="Copper is key to the energy transition, enabling more efficient and sustainable power grids.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Energy Transition <span class="plus-icon">+</span></div>
+                            <p>Copper is key to the energy transition, enabling more efficient and sustainable power grids.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/movilidad.png"
+                            data-description="From electric vehicles to charging infrastructure, copper accelerates the shift towards zero-emission transport.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Mobility <span class="plus-icon">+</span></div>
+                            <p>From electric vehicles to charging infrastructure, copper accelerates the shift towards zero-emission transport.</p>
+                        </div>
+
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/innovacion.png"
+                            data-description="Smart cities, telecommunications and advanced technology rely on copper to keep growing.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Innovation <span class="plus-icon">+</span></div>
+                            <p>Smart cities, telecommunications and advanced technology rely on copper to keep growing.</p>
+                        </div>
+
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/circularidad.png"
+                            data-description="Durability, recyclability and efficiency: copper is a cornerstone of the circular economy and responsible development.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Circularity <span class="plus-icon">+</span></div>
+                            <p>Durability, recyclability and efficiency: copper is a cornerstone of the circular economy and responsible development.</p>
+                        </div>
+
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/conectividad.png"
+                            data-description="From fibre optics to electronic devices, copper keeps the world connected.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Connectivity <span class="plus-icon">+</span></div>
+                            <p>From fibre optics to electronic devices, copper keeps the world connected.</p>
+                        </div>
+
+                        <div class="timeline-item-datos" data-image="assets/pantalla12/cobre.png"
+                            data-description="Data centres require large amounts of copper for electrical wiring and transmission. AI relies on high-power data centres and connectivity.">
+                            <div class="dot-datos"></div>
+                            <div class="chip-datos">Copper and Artificial Intelligence <span class="plus-icon">+</span>
+                            </div>
+                            <p>Data centres require large amounts of copper for electrical wiring and transmission.<br>AI relies on high-power data centres and connectivity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-buttons-pieat">
+                    <button class="btn-outline"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-2')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                    <button class="btn-filled"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: center; align-items: center;"
+                        onclick="showGallery('screen-12', 0, true)">View Gallery</button>
+                </div>
+            </section>
+
+            <!-- Pantalla 11: Mapa Corredor Norte -->
+            <section id="screen-11" class="screen screen-mapa-container">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+                <div class="detail-header-simple" onclick="goToScreen('screen-8')">
+                    <h3 class="text-blue">Northern Corridor</h3>
+                    <img src="assets/pantalla5/fechaabajo.png" class="btn-arrow-down" alt="Down arrow">
+                </div>
+
+                <div class="mapa-wrapper" onclick="openMapZoom('assets/pantalla11/map-northern-corridor-en.png')">
+                    <!-- Se asume que el asset se llamará así según instrucciones del usuario -->
+                    <img src="assets/pantalla11/map-northern-corridor-en.png" alt="Northern Corridor map" class="mapa-img-rounded">
+                </div>
+
+                <div class="bottom-buttons-pieat">
+                    <button class="btn-outline"
+                        style="max-width: 250px; width: 100%; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-8')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Pantalla 12: Detalle de Datos Cortos (Imagen) -->
+            <section id="screen-12" class="screen">
+                <div class="header">
+                    <img src="assets/general/vicunia.png" alt="Vicuña" class="logo-title">
+                    <img src="assets/general/world-class-mining-project.png"
+                        alt="A world-class mining project" class="logo-subtitle">
+                </div>
+
+                <div class="image-detail-container">
+                    <img id="dynamic-data-image" src="" alt="Quick Facts detail" class="image-detail-rounded">
+                </div>
+
+                <div class="bottom-buttons-pieat gallery-nav-buttons" style="justify-content: space-between;">
+                    <button class="btn-outline"
+                        style="max-width: 150px; display: flex; justify-content: space-between; align-items: center;"
+                        onclick="goToScreen('screen-10')">
+                        <span>&lt;</span> <span>Back</span> <span style="opacity: 0;">&gt;</span>
+                    </button>
+                    <div id="gallery-controls" class="gallery-arrows-inline hidden" style="display: none;">
+                        <button class="gallery-arrow-inline" onclick="prevImage()">&lt;</button>
+                        <button class="gallery-arrow-inline" onclick="nextImage()">&gt;</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Navigation Bar -->
+            <nav id="bottom-nav" class="hidden">
+                <div class="nav-item" onclick="goToScreen('screen-2')">
+                    <img src="assets/general/inicio.png" alt="Home">
+                    <span>Home</span>
+                </div>
+                <div class="nav-item" onclick="goToScreen('screen-3')">
+                    <img src="assets/general/etapa1.png" alt="Stage 1">
+                    <span>Stage 1</span>
+                </div>
+                <div class="nav-item" onclick="goToScreen('screen-4')">
+                    <img src="assets/general/etapa2.png" alt="Stage 2">
+                    <span>Stage 2</span>
+                </div>
+                <div class="nav-item" onclick="goToScreen('screen-5')">
+                    <img src="assets/general/etapa3.png" alt="Stage 3">
+                    <span>Stage 3</span>
+                </div>
+                <div class="nav-item" onclick="goToScreen('screen-6')">
+                    <img src="assets/general/pasos.png" alt="Next Steps">
+                    <span>Next Steps</span>
+                </div>
+                <div class="nav-item" onclick="goToScreen('screen-10')">
+                    <img src="assets/general/datos.png" alt="Facts">
+                    <span>Facts</span>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <script src="touchscreenmain/touchscreen.js?v=04en"></script>
+
+    <!-- Modal Zoom Mapa -->
+    <div id="map-zoom-modal" class="map-zoom-modal">
+        <div class="close-zoom" onclick="closeMapZoom()">×</div>
+        <div class="map-zoom-content" onclick="closeMapZoom()">
+            <img id="zoomed-map-img" src="" alt="Map zoom" class="map-zoom-img" onclick="event.stopPropagation()">
+        </div>
+    </div>
+
+    <script src="script.js?v=04en"></script>
+</body>
+
+</html>
